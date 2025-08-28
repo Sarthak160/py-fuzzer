@@ -1,0 +1,63 @@
+preScript: ""
+postScript: ""
+template:
+    b: "3"
+    d: "2"
+    d1: "4"
+    d2: "1"
+    d3: "0"
+    entitytypesix0: users
+    entitytypesix2: tasks
+    entitytypesix3: comments
+    entitytypesix4: files
+    entitytypesix5: artifacts
+    entitytypesix6: reports
+    id: file_ps_lh6wxgpwskb1
+    id1: report_ps_fb5mwxkvgdjn
+    note: "0.23507516481237645"
+    note1: "0.2445425619125131"
+    note2: "0.5878051651911839"
+    note3: worker 7 seq 0
+    note4: "0.7957202632117738"
+    note5: "0.7735052857092053"
+    note6: "0.6045921553459583"
+    note7: worker 0 seq 0
+    note8: "0.6591575824615379"
+    note9: "0.6139915814750432"
+    note10: "0.35124160946329697"
+    note11: "0.5128382453557587"
+    note12: "0.47299188413087734"
+    note13: "0.4271073285989153"
+    note14: "0.44126079562241327"
+    note15: "0.8398697754772791"
+    note16: "0.4350458266903513"
+    note17: "0.8533911644202244"
+    note18: worker 5 seq 0
+    note19: worker 0 seq 1
+    note20: worker 4 seq 0
+    note21: "0.7690445297994065"
+    note22: worker 1 seq 0
+    note23: "0.4771812485075435"
+    note24: "0.6547122917913746"
+    note25: "0.5324727726566163"
+    note26: "0.5042775912669287"
+    note27: "0.9151278445276345"
+    note28: "0.6505769530742129"
+    note29: "0.5014547346983168"
+    note30: "0.6493036280045085"
+    note31: "0.8422979974854898"
+    note32: "0.6839948842263321"
+    note33: "0.6963074446510751"
+    note34: worker 3 seq 0
+    note35: "0.7867290910314293"
+    note36: worker 2 seq 0
+    rand: "0.7098799822170164"
+    rand1: "0.9010479999077664"
+    rand2: "0.17024009138153284"
+    rand3: "0.38424706375733464"
+    rand4: "0.27533692155104417"
+    rand5: "0.06678820929494689"
+    rand6: "0.5704212955959141"
+    rand7: "0.27098770335454736"
+mockRegistry: null
+metadata: {}

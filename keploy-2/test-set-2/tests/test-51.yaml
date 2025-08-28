@@ -1,0 +1,47 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-51
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .5}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "327"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":5,"blob_flags":30,"blob_numbers":31,"blob_text_size":194,"compact":true,"payload":{"graph":{"children":[{"leaf":true,"note":0.26361150238039777}],"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[]},"note":"worker 43 seq 0","rand":0.5839769651699924,"refs":[]},"ref_max_depth":{{int .b}},"ref_max_refs":{{int .d3}}}'
+        timestamp: 2025-08-25T12:27:07.663393971Z
+    resp:
+        status_code: 200
+        header:
+            Content-Length: "50"
+            Content-Type: application/json
+            Date: Mon, 25 Aug 2025 12:26:59 GMT
+            Server: uvicorn
+        body: '{"error":"request not present","replay_only":true}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-25T12:27:09.679561451Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756124829
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .5}} \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --header 'Connection: keep-alive' \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --data "{\"amplify\":5,\"blob_flags\":30,\"blob_numbers\":31,\"blob_text_size\":194,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"leaf\":true,\"note\":0.26361150238039777}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[]},\"note\":\"worker 43 seq 0\",\"rand\":0.5839769651699924,\"refs\":[]},\"ref_max_depth\":{{int .b}},\"ref_max_refs\":{{int .d3}}}"

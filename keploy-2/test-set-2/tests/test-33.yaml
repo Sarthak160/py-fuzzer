@@ -1,0 +1,47 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-33
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .4}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "327"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":{{int .d2}},"blob_flags":13,"blob_numbers":34,"blob_text_size":146,"compact":true,"payload":{"graph":{"children":[{"leaf":true,"note":{{float .note6}}}],"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[]},"note":"{{string .note52}}","rand":{{float .rand18}},"refs":[]},"ref_max_depth":{{int .b}},"ref_max_refs":9}'
+        timestamp: 2025-08-25T12:26:55.916908792Z
+    resp:
+        status_code: 200
+        header:
+            Content-Length: "667"
+            Content-Type: application/json
+            Date: Mon, 25 Aug 2025 12:26:20 GMT
+            Server: uvicorn
+        body: '{"blobs":[{"flags":{"f0":true,"f1":true,"f2":true,"f3":true,"f4":false,"f5":false,"f6":true,"f7":true},"numbers":[410673,410235,226299,834194,608011,621993,884413,439441],"text":"BO6RDwzLtagpNxDuYWNcgEU7nXB7oOTQK3a9LMOS9oPcKeS07pWfg3ASTP6HG8lUoI2iNAgUvWgaScrdeMpyjuuZZglwNYKuljWipf8WJqZuZcuaiySluXEXtkhyH5MD"}],"entity_type":"files","id":"file_ps_p2cdg07sizkg","payload":{"graph":{"children":[{"leaf":true,"note":{{float .note6}}}],"meta":{"b":3,"d":4,"r":3},"refs":[]},"note":"{{string .note52}}","rand":{{float .rand18}},"refs":[]},"ref_users_9876":{"id":"user_ps_qz63ps5omcc8","meta":"loUAAfa3kfimIdrwA0it6 vo","nested":{},"type":"users"},"ts":1756115169.1841404}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-25T12:26:59.744666029Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756124819
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .4}} \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --header 'Connection: keep-alive' \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --data "{\"amplify\":{{int .d2}},\"blob_flags\":13,\"blob_numbers\":34,\"blob_text_size\":146,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"leaf\":true,\"note\":{{float .note6}}}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[]},\"note\":\"{{string .note52}}\",\"rand\":{{float .rand18}},\"refs\":[]},\"ref_max_depth\":{{int .b}},\"ref_max_refs\":9}"

@@ -1,0 +1,72 @@
+preScript: ""
+postScript: ""
+template:
+    d: "2"
+    d1: "4"
+    d2: "1"
+    d3: "0"
+    d4: "3"
+    entitytypesix0: users
+    entitytypesix2: tasks
+    entitytypesix3: comments
+    entitytypesix4: files
+    entitytypesix5: artifacts
+    entitytypesix6: reports
+    id: task_ps_253716pl4ytm
+    id1: task_ps_253716pl4ytm
+    id2: task_ps_253716pl4ytm
+    id3: task_ps_253716pl4ytm
+    id4: task_ps_253716pl4ytm
+    note: "0.351610828397788"
+    note1: "0.6045921553459583"
+    note2: "0.5324727726566163"
+    note3: "0.4350458266903513"
+    note4: worker 4 seq 3
+    note5: worker 4 seq 0
+    note6: worker 3 seq 5
+    note7: "0.7803950262081791"
+    note8: "0.5128382453557587"
+    note9: "0.2925101902403099"
+    note10: "0.35124160946329697"
+    note11: "0.6673031480364927"
+    note12: "0.4271073285989153"
+    note13: "0.035459934517627856"
+    note14: "0.7957202632117738"
+    note15: "0.4771812485075435"
+    note16: "0.6547122917913746"
+    note17: "0.6591575824615379"
+    note18: "0.5006361219980738"
+    note19: "0.5759399078355073"
+    note20: worker 1 seq 0
+    note21: "0.6839948842263321"
+    note22: "0.23507516481237645"
+    note23: "0.7974394723187159"
+    note24: "0.5843094675437377"
+    note25: "0.7867290910314293"
+    note26: "0.6963074446510751"
+    note27: "0.7040728363035875"
+    note28: "0.756300642359719"
+    note29: "0.47299188413087734"
+    note30: worker 3 seq 0
+    note31: "0.04684746861281652"
+    note32: "0.7735052857092053"
+    note33: "0.6139915814750432"
+    note34: worker 1 seq 4
+    note35: "0.7690445297994065"
+    note36: "0.44126079562241327"
+    note37: worker 2 seq 0
+    note38: worker 0 seq 0
+    note39: "0.8422979974854898"
+    note40: worker 8 seq 0
+    note41: "0.9151278445276345"
+    rand: "0.17024009138153284"
+    rand1: "0.7098799822170164"
+    rand2: "0.6989554219377316"
+    rand3: "0.5222533242737517"
+    rand4: "0.6980520918519268"
+    rand5: "0.8750939692456395"
+    rand6: "0.27533692155104417"
+    rand7: "0.27098770335454736"
+    rand8: "0.5704212955959141"
+mockRegistry: null
+metadata: {}

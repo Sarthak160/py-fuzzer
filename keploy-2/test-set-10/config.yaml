@@ -1,0 +1,56 @@
+preScript: ""
+postScript: ""
+appCommand: ""
+template:
+    Accept: '*/*'
+    AcceptEncoding: gzip, deflate
+    Connection: keep-alive
+    ContentType: application/json
+    Host: localhost:8000
+    UserAgent: python-httpx/0.27.0
+    amplify: "5"
+    b: "3"
+    blob_numbers: "50"
+    d: "4"
+    d1: "2"
+    d2: "1"
+    d3: "0"
+    entity_type: files
+    entity_type1: artifacts
+    entity_type2: reports
+    entity_type3: tasks
+    id: file_ps_12wteqky4kt3
+    id1: report_ps_4n96bwaim6cy
+    note: worker 0 seq 0
+    note1: "0.7957202632117738"
+    note2: "0.6045921553459583"
+    note3: "0.7735052857092053"
+    note4: worker 2 seq 0
+    note5: "0.7867290910314293"
+    note6: "0.5324727726566163"
+    note7: "0.35124160946329697"
+    note8: "0.8422979974854898"
+    note9: "0.6591575824615379"
+    note10: "0.6963074446510751"
+    note11: "0.4771812485075435"
+    note12: worker 1 seq 0
+    note13: "0.5128382453557587"
+    note14: "0.23507516481237645"
+    note15: "0.7690445297994065"
+    note16: "0.6139915814750432"
+    note17: "0.47299188413087734"
+    note18: "0.6839948842263321"
+    note19: worker 3 seq 0
+    note20: "0.4271073285989153"
+    note21: "0.4350458266903513"
+    note22: "0.9151278445276345"
+    note23: "0.44126079562241327"
+    note24: "0.6547122917913746"
+    rand: "0.7098799822170164"
+    rand1: "0.27533692155104417"
+    rand2: "0.27098770335454736"
+    rand3: "0.17024009138153284"
+    ref_max_depth: "5"
+    type: files
+mockRegistry: null
+metadata: {}

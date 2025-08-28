@@ -1,0 +1,49 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-15
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .01}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "1197"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":"{{string .b1}}","blob_flags":55,"blob_numbers":25,"blob_text_size":480,"compact":true,"payload":{"graph":{"children":[{"children":[{"children":[{"children":[{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]},{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]},{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d4}}","r":"{{string .b1}}"},"refs":[]},{"children":[{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d4}}","r":"{{string .b1}}"},"refs":[]},{"children":[{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d4}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d7}}","r":"{{string .b1}}"},"refs":[]},{"children":[{"children":[{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]},{"leaf":true,"note":"{{string .note180}}"}],"meta":{"b":"{{string .b1}}","d":"{{string .d4}}","r":"{{string .b1}}"},"refs":[]},{"leaf":true,"note":"{{string .note167}}"}],"meta":{"b":"{{string .b1}}","d":"{{string .d7}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .b1}}","r":"{{string .b1}}"},"refs":[]},{"children":[{"leaf":true,"note":"{{string .note168}}"}],"meta":{"b":"{{string .b1}}","d":"{{string .b1}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d6}}","r":"{{string .b1}}"},"refs":[]},"note":"{{string .note301}}","rand":"{{string .rand37}}","refs":[]},"ref_max_depth":"{{string .d6}}","ref_max_refs":5}'
+        timestamp: 2025-08-25T09:45:24.268065937Z
+    resp:
+        status_code: 200
+        header:
+            Content-Encoding: gzip
+            Content-Length: "595"
+            Content-Type: application/json
+            Date: Mon, 25 Aug 2025 09:45:03 GMT
+            Server: uvicorn
+            Vary: Accept-Encoding
+        body: '{"blobs":[{"flags":{"f0":false,"f1":true,"f2":false,"f3":false,"f4":false,"f5":true,"f6":false,"f7":false},"numbers":[390459,982022,912477,745273,221613,195064,274445,755929],"text":"lG1CsGg2ZG7Ew9Y0MnVwlvOuC8CFVCzBTiPOixxJULn95ziG78 rbKQBdG88Duo8gIrbVH6bEHNTEZ9FH8uU14LycDgSwPJJi bCYAbHhVVTRJSZRSvFbT3KPPDdGUsR"}],"entity_type":"users","id":"user_ps_f4r13h1s4si8","payload":{"graph":{"children":[{"children":[{"children":[{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]}],"meta":{"b":3,"d":2,"r":3},"refs":[]},{"children":[{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"leaf":true,"note":"{{string .note180}}"}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"leaf":true,"note":"{{string .note167}}"}],"meta":{"b":3,"d":2,"r":3},"refs":[]}],"meta":{"b":3,"d":3,"r":3},"refs":[]},{"children":[{"leaf":true,"note":"{{string .note168}}"}],"meta":{"b":3,"d":3,"r":3},"refs":[]}],"meta":{"b":3,"d":4,"r":3},"refs":[]},"note":"{{string .note301}}","rand":"{{string .rand37}}","refs":[]},"ref_tasks_3987":{"id":"task_ps_efyk6frajurc","meta":"PyUeAnO8te79XK6zNjezgjXD","nested":{},"type":"tasks"},"ref_tasks_7992":{"id":"task_ps_n64aevn9d9ku","meta":"oDvkEbk39yX9ivKZITiBmkfl","nested":{},"type":"tasks"},"ts":1756115124.2687864}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-25T09:45:28.566868938Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756115128
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .01}} \
+      --header 'Connection: keep-alive' \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --data "{\"amplify\":\"{{string .b1}}\",\"blob_flags\":55,\"blob_numbers\":25,\"blob_text_size\":480,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d4}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"children\":[{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d4}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"children\":[{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d4}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d7}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"children\":[{\"children\":[{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"leaf\":true,\"note\":\"{{string .note180}}\"}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d4}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"leaf\":true,\"note\":\"{{string .note167}}\"}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d7}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .b1}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"children\":[{\"leaf\":true,\"note\":\"{{string .note168}}\"}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .b1}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d6}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},\"note\":\"{{string .note301}}\",\"rand\":\"{{string .rand37}}\",\"refs\":[]},\"ref_max_depth\":\"{{string .d6}}\",\"ref_max_refs\":5}"

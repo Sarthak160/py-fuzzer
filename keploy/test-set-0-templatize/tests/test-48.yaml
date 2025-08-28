@@ -1,0 +1,49 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-48
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .entitytypesix1}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "433"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":{{int .d1}},"blob_flags":33,"blob_numbers":51,"blob_text_size":131,"compact":true,"payload":{"graph":{"children":[{"children":[{"leaf":true,"note":{{float .note217}}},{"leaf":true,"note":{{float .note87}}}],"meta":{"b":{{int .b}},"d":{{int .b}},"r":{{int .b}}},"refs":[]}],"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[]},"note":"{{string .note124}}","rand":{{float .rand53}},"refs":[]},"ref_max_depth":5,"ref_max_refs":13}'
+        timestamp: 2025-08-27T12:32:02.578655915Z
+    resp:
+        status_code: 200
+        header:
+            Content-Encoding: gzip
+            Content-Length: "1287"
+            Content-Type: application/json
+            Date: Wed, 27 Aug 2025 12:32:02 GMT
+            Server: uvicorn
+            Vary: Accept-Encoding
+        body: '{"blobs":[{"flags":{"f0":true,"f1":false,"f2":false,"f3":true,"f4":true,"f5":true,"f6":false,"f7":true},"numbers":[957166,363835,323417,708895,543692,68127,184495,36025],"text":"cOWNMg5XJPTJpJieZ QqmGXYDSYuyU88bP0PajaAm3F7hFaejVM2F7EgzfdzgnNGNndSbVcEsLOo3YhEfJaHkcruBPkcnPQ11tLgeRyGztW5STAPYcYhKKe2mf0bKYk1"}],"entity_type":"projects","id":"project_ps_7e1n2sya4xhv","payload":{"graph":{"children":[{"children":[{"leaf":true,"note":{{float .note217}}},{"leaf":true,"note":{{float .note87}}}],"meta":{"b":3,"d":3,"r":3},"refs":[]}],"meta":{"b":3,"d":4,"r":3},"refs":[]},"note":"{{string .note124}}","rand":{{float .rand53}},"refs":[]},"ref_artifacts_8117":{"id":"artifact_ps_3qo6xjvjulfs","meta":"LcQAH0Ka96zIjMTPhDQSMp2y","nested":{"ref_projects_7727":{"id":"project_ps_lg1s2iybg66l","meta":"B8wvlf1IRMJWXxNMWCVRtO85","nested":{"ref_artifacts_9383":{"id":"artifact_ps_8e1l22s9w11i","meta":"rmEpHHPVQzBVWPNteM1qJ0xw","nested":{},"type":"artifacts"}},"type":"projects"},"ref_reports_3464":{"id":"report_ps_8m6sxqygou7s","meta":"pV37U17fgTQYsfHfRFLQuu0p","nested":{"ref_artifacts_5737":{"id":"artifact_ps_r4krimn1tbqx","meta":"3r4paMbJm9HwKZnOJv qfSpd","nested":{},"type":"artifacts"},"ref_reports_948":{"id":"report_ps_5wzc75r18pf4","meta":"v h4o4ic1MnWv6DdL4hq9Tzh","nested":{},"type":"reports"}},"type":"reports"}},"type":"artifacts"},"ref_users_4520":{"id":"user_ps_37l95jgkbgch","meta":"n5K8fQN 6V4J1WjV2xECkAfO","nested":{"ref_artifacts_4749":{"id":"artifact_ps_3qo6xjvjulfs","meta":"WcoaQNegR9onJRa5foVdV54Z","nested":{},"type":"artifacts"},"ref_artifacts_9957":{"id":"artifact_ps_2qguafqjhqcb","meta":"JzxqONP18vdCvIW73B9DmWK9","nested":{},"type":"artifacts"},"ref_projects_9047":{"id":"project_ps_ehwk2lg6jd23","meta":"5cySRVKemsQvzllgMK2jiU7r","nested":{"ref_reports_406":{"id":"report_ps_8m6sxqygou7s","meta":"yW17QzwRsw5sFU2xz9bjEwCF","nested":{},"type":"reports"},"ref_tasks_8602":{"id":"task_ps_bl8zi4lgjjxh","meta":"JVpdvjfuWB16tKgZ8Ytjnvnr","nested":{},"type":"tasks"},"ref_users_1711":{"id":"user_ps_a8mx77vd1jqb","meta":"iBp8PfA828rIPcvFoa6BbBIK","nested":{},"type":"users"}},"type":"projects"}},"type":"users"},"ref_users_6644":{"id":"user_ps_4cvag6jl6m4f","meta":"N sL4C1DL7KD888G8lZE IRF","nested":{"ref_tasks_2272":{"id":"task_ps_1r1plt6yn7b8","meta":"7UdooTkdswH5vXPS030l5r3X","nested":{"ref_comments_251":{"id":"comment_ps_a2r2lkw2fxjk","meta":"jizo7HeVi2isuaLu6WFKGqSV","nested":{},"type":"comments"}},"type":"tasks"},"ref_users_2220":{"id":"user_ps_g3kkjd21awxq","meta":"B QWfFeCw6eRZoimewipAbXE","nested":{"ref_comments_6716":{"id":"comment_ps_wb7h3phapybc","meta":"aMeU5ZUNYZYTnSDocj9riVaM","nested":{},"type":"comments"},"ref_projects_2511":{"id":"project_ps_nzdj76pes2as","meta":"yWPLAyjE934aPPtQIwE8Dc1L","nested":{},"type":"projects"},"ref_users_1536":{"id":"user_ps_4cvag6jl6m4f","meta":"xVV1NN0XVxRyGcjLhmN jUDz","nested":{},"type":"users"}},"type":"users"}},"type":"users"},"ts":1756297922.5868871}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-27T12:32:03.686781566Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756297923
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .entitytypesix1}} \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --header 'Connection: keep-alive' \
+      --data "{\"amplify\":{{int .d1}},\"blob_flags\":33,\"blob_numbers\":51,\"blob_text_size\":131,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"children\":[{\"leaf\":true,\"note\":{{float .note217}}},{\"leaf\":true,\"note\":{{float .note87}}}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .b}},\"r\":{{int .b}}},\"refs\":[]}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[]},\"note\":\"{{string .note124}}\",\"rand\":{{float .rand53}},\"refs\":[]},\"ref_max_depth\":5,\"ref_max_refs\":13}"

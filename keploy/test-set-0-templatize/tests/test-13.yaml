@@ -1,0 +1,49 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-13
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .entitytypesix3}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "527"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":{{int .d2}},"blob_flags":29,"blob_numbers":64,"blob_text_size":208,"compact":true,"payload":{"graph":{"children":[{"leaf":true,"note":{{float .note66}}}],"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[{"id":"{{string .id1}}","type":"{{string .entitytypesix2}}"}]},"note":"{{string .note97}}","rand":{{float .rand2}},"refs":[{"id":"{{string .id6}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id2}}","type":"{{string .entitytypesix5}}"},{"id":"{{string .id5}}","type":"{{string .entitytypesix2}}"}]},"ref_max_depth":{{int .b}},"ref_max_refs":{{int .d3}}}'
+        timestamp: 2025-08-27T12:31:55.539214131Z
+    resp:
+        status_code: 200
+        header:
+            Content-Encoding: gzip
+            Content-Length: "648"
+            Content-Type: application/json
+            Date: Wed, 27 Aug 2025 12:31:54 GMT
+            Server: uvicorn
+            Vary: Accept-Encoding
+        body: '{"blobs":[{"flags":{"f0":false,"f1":false,"f2":true,"f3":true,"f4":true,"f5":true,"f6":true,"f7":true},"numbers":[411551,708907,526967,604363,925204,966939,382139,377500],"text":"kjahvdROnHgfPA8x0t1NvbSGTprjmBADr6CPg2OfozC8Dr3XLLUws1jWl inPWIOfAZKBB9nwA4JyStfGSd0zeLSsqyTXnZCS1bDIgc77nbn1oDA6KTyrCC3kObWDvn1"}],"entity_type":"comments","id":"comment_ps_rg7ff0rs20gz","payload":{"graph":{"children":[{"leaf":true,"note":{{float .note66}}}],"meta":{"b":3,"d":4,"r":3},"refs":[{"id":"task_ps_n8j9rlh1kzp0","type":"tasks"}]},"note":"{{string .note97}}","rand":{{float .rand2}},"refs":[{"id":"file_ps_sta9ws3okx0m","type":"files"},{"id":"artifact_ps_38cspck1ovuj","type":"artifacts"},{"id":"task_ps_0ga9ziz9yy2v","type":"tasks"}]},"ref_users_4198":{"id":"user_ps_4cvag6jl6m4f","meta":"pl6UnsekSyN0UcOmGldnfiL4","nested":{"ref_reports_4374":{"id":"report_ps_8m6sxqygou7s","meta":"oY8wX9FgnJqZuZL9JsPAxuJn","nested":{},"type":"reports"}},"type":"users"},"ref_users_5658":{"id":"user_ps_4cvag6jl6m4f","meta":"IhYZU0uY YhIyJ3XvkGsIULF","nested":{},"type":"users"},"ts":1756297915.5399566}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-27T12:31:56.55694986Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756297916
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .entitytypesix3}} \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --header 'Connection: keep-alive' \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --data "{\"amplify\":{{int .d2}},\"blob_flags\":29,\"blob_numbers\":64,\"blob_text_size\":208,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"leaf\":true,\"note\":{{float .note66}}}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix2}}\"}]},\"note\":\"{{string .note97}}\",\"rand\":{{float .rand2}},\"refs\":[{\"id\":\"{{string .id6}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id2}}\",\"type\":\"{{string .entitytypesix5}}\"},{\"id\":\"{{string .id5}}\",\"type\":\"{{string .entitytypesix2}}\"}]},\"ref_max_depth\":{{int .b}},\"ref_max_refs\":{{int .d3}}}"

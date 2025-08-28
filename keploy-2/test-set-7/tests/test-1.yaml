@@ -1,0 +1,43 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-1
+spec:
+    metadata: {}
+    req:
+        method: GET
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/schema
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: ""
+        timestamp: 2025-08-26T05:53:59.060171936Z
+    resp:
+        status_code: 200
+        header:
+            Content-Length: "86"
+            Content-Type: application/json
+            Date: Tue, 26 Aug 2025 05:53:58 GMT
+            Server: uvicorn
+        body: '{"entity_types":["{{string .entitytypesix0}}","projects","{{string .entitytypesix2}}","{{string .entitytypesix3}}","{{string .entitytypesix4}}","{{string .entitytypesix5}}","{{string .entitytypesix6}}"]}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-26T05:53:59.111636685Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756187639
+curl: |
+    curl --request GET \
+      --url http://localhost:8000/schema \
+      --header 'Connection: keep-alive' \
+      --header 'Host: localhost:8000' \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \

@@ -1,0 +1,47 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-7
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .entitytypesix0}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "2422"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":5,"blob_flags":59,"blob_numbers":32,"blob_text_size":219,"compact":true,"payload":{"graph":{"children":[{"children":[{"children":[{"children":[{"leaf":true,"note":0.7040728363035875},{"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"}]}],"meta":{"b":{{int .b}},"d":{{int .d2}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"}]},{"children":[{"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"}]},{"leaf":true,"note":0.04684746861281652}],"meta":{"b":{{int .b}},"d":{{int .d2}},"r":{{int .b}}},"refs":[{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"}]},{"children":[{"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"}]},{"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"}]},{"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"}]}],"meta":{"b":{{int .b}},"d":{{int .d2}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"}]}],"meta":{"b":{{int .b}},"d":{{int .d}},"r":{{int .b}}},"refs":[{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"}]}],"meta":{"b":{{int .b}},"d":{{int .b}},"r":{{int .b}}},"refs":[{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"}]}],"meta":{"b":{{int .b}},"d":{{int .d1}},"r":{{int .b}}},"refs":[{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"}]},"note":"worker 1 seq 2","rand":0.6989554219377316,"refs":[{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"},{"id":"{{string .id}}","type":"{{string .entitytypesix4}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"},{"id":"{{string .id1}}","type":"{{string .entitytypesix6}}"}]},"ref_max_depth":5,"ref_max_refs":{{int .b}}}'
+        timestamp: 2025-08-25T12:34:22.794241432Z
+    resp:
+        status_code: 200
+        header:
+            Content-Length: "50"
+            Content-Type: application/json
+            Date: Mon, 25 Aug 2025 12:34:16 GMT
+            Server: uvicorn
+        body: '{"error":"request not present","replay_only":true}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-25T12:34:27.173731322Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756125267
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .entitytypesix0}} \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --header 'Connection: keep-alive' \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --data "{\"amplify\":5,\"blob_flags\":59,\"blob_numbers\":32,\"blob_text_size\":219,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[{\"leaf\":true,\"note\":0.7040728363035875},{\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"}]}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d2}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"}]},{\"children\":[{\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"}]},{\"leaf\":true,\"note\":0.04684746861281652}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d2}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"}]},{\"children\":[{\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"}]},{\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"}]},{\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"}]}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d2}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"}]}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"}]}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .b}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"}]}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d1}},\"r\":{{int .b}}},\"refs\":[{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"}]},\"note\":\"worker 1 seq 2\",\"rand\":0.6989554219377316,\"refs\":[{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"},{\"id\":\"{{string .id}}\",\"type\":\"{{string .entitytypesix4}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"},{\"id\":\"{{string .id1}}\",\"type\":\"{{string .entitytypesix6}}\"}]},\"ref_max_depth\":5,\"ref_max_refs\":{{int .b}}}"

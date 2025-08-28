@@ -1,0 +1,49 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-25
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .61}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "763"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":"{{string .d7}}","blob_flags":12,"blob_numbers":50,"blob_text_size":500,"compact":true,"payload":{"graph":{"children":[{"children":[{"children":[{"children":[{"leaf":true,"note":"{{string .note187}}"},{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]},{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d4}}","r":"{{string .b1}}"},"refs":[]},{"leaf":true,"note":"{{string .note213}}"},{"children":[{"meta":{"b":"{{string .b1}}","d":"{{string .d5}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d4}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d7}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .b1}}","r":"{{string .b1}}"},"refs":[]}],"meta":{"b":"{{string .b1}}","d":"{{string .d6}}","r":"{{string .b1}}"},"refs":[]},"note":"{{string .note268}}","rand":"{{string .rand35}}","refs":[]},"ref_max_depth":6,"ref_max_refs":6}'
+        timestamp: 2025-08-25T09:45:47.864103364Z
+    resp:
+        status_code: 200
+        header:
+            Content-Encoding: gzip
+            Content-Length: "761"
+            Content-Type: application/json
+            Date: Mon, 25 Aug 2025 09:45:03 GMT
+            Server: uvicorn
+            Vary: Accept-Encoding
+        body: '{"blobs":[{"flags":{"f0":false,"f1":false,"f2":true,"f3":true,"f4":true,"f5":false,"f6":true,"f7":false},"numbers":[241806,257997,984875,603754,996122,329001,246904,355151],"text":"fByK6Icipa8mOJpQ7TKC62UcrhWID7jp7MKfcG2vznqNgocQsXnNRzM2FH201pgjWdlQW1gRQwtQSU9HcGVrxuO7ab1mHWVFg7np98Sm qP4 BC5cxEVHpdCNEh9gPI4"}],"entity_type":"reports","id":"report_ps_jzq4n7viclf3","payload":{"graph":{"children":[{"children":[{"children":[{"children":[{"leaf":true,"note":"{{string .note187}}"},{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"leaf":true,"note":"{{string .note213}}"},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]}],"meta":{"b":3,"d":2,"r":3},"refs":[]}],"meta":{"b":3,"d":3,"r":3},"refs":[]}],"meta":{"b":3,"d":4,"r":3},"refs":[]},"note":"{{string .note268}}","rand":"{{string .rand35}}","refs":[]},"ref_artifacts_8943":{"id":"artifact_ps_s86c1c6p6cxf","meta":"jOe7cEcwJkGcvJZ3fs1aNAeU","nested":{"ref_tasks_5387":{"id":"task_ps_2x158n2qx9qa","meta":"VLzjaQPTmN9jghXVuz5vWx70","nested":{},"type":"tasks"},"ref_users_4967":{"id":"user_ps_kfjddd5sjh1e","meta":"WKOUs9FR25hj3YtOBC15OLgc","nested":{},"type":"users"}},"type":"artifacts"},"ref_projects_4360":{"id":"project_ps_r24y15y9htt3","meta":"sINt4lmxB85hxUmDEWx8Lxgy","nested":{},"type":"projects"},"ref_tasks_4219":{"id":"task_ps_2x158n2qx9qa","meta":"EQm68hFwGpl8mgT5EqdGsBmX","nested":{"ref_projects_3918":{"id":"project_ps_c4hl8ydobmu2","meta":"5OzmoGWMf5gFJp1ZwIFUqMis","nested":{},"type":"projects"}},"type":"tasks"},"ts":1756115147.864644}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-25T09:45:52.231312759Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756115152
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .61}} \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --header 'Connection: keep-alive' \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --data "{\"amplify\":\"{{string .d7}}\",\"blob_flags\":12,\"blob_numbers\":50,\"blob_text_size\":500,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[{\"leaf\":true,\"note\":\"{{string .note187}}\"},{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d4}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},{\"leaf\":true,\"note\":\"{{string .note213}}\"},{\"children\":[{\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d5}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d4}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d7}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .b1}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]}],\"meta\":{\"b\":\"{{string .b1}}\",\"d\":\"{{string .d6}}\",\"r\":\"{{string .b1}}\"},\"refs\":[]},\"note\":\"{{string .note268}}\",\"rand\":\"{{string .rand35}}\",\"refs\":[]},\"ref_max_depth\":6,\"ref_max_refs\":6}"

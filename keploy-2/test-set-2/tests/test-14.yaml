@@ -1,0 +1,47 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-14
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .3}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
+            Content-Length: "329"
+            Content-Type: application/json
+            Host: localhost:8000
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":5,"blob_flags":57,"blob_numbers":32,"blob_text_size":126,"compact":true,"payload":{"graph":{"children":[{"leaf":true,"note":{{float .note59}}}],"meta":{"b":{{int .b}},"d":{{int .d3}},"r":{{int .b}}},"refs":[]},"note":"{{string .note133}}","rand":{{float .rand19}},"refs":[]},"ref_max_depth":{{int .b}},"ref_max_refs":11}'
+        timestamp: 2025-08-25T12:26:18.480530897Z
+    resp:
+        status_code: 200
+        header:
+            Content-Length: "899"
+            Content-Type: application/json
+            Date: Mon, 25 Aug 2025 12:25:55 GMT
+            Server: uvicorn
+        body: '{"blobs":[{"flags":{"f0":true,"f1":false,"f2":false,"f3":true,"f4":false,"f5":false,"f6":false,"f7":true},"numbers":[56889,299918,251756,431420,193101,772435,477252,298089],"text":"YgG1FIhAqdmNk0lqR n234oaBrgLDtkXLMtHhfdsQaoXGm3fqBwIbRnKDzd1oREq4Pln sb7aA8TZydpdKYKIyTctK7kyfiOKiU0KJz4xlINrQ0Q856lJFXhg47kT6"}],"entity_type":"comments","id":"comment_ps_8c0anpfpc8s5","payload":{"graph":{"children":[{"leaf":true,"note":{{float .note59}}}],"meta":{"b":3,"d":4,"r":3},"refs":[]},"note":"{{string .note133}}","rand":{{float .rand19}},"refs":[]},"ref_files_4736":{"id":"file_ps_5crq49ods5iv","meta":"tSEmQlyTztdOWfKY0SvWEcFS","nested":{},"type":"files"},"ref_projects_7577":{"id":"project_ps_i5jarsffhqlz","meta":"a4PQojN7SiFVC6HYym8XO9DN","nested":{},"type":"projects"},"ref_users_4028":{"id":"user_ps_wsgtpo2gtar5","meta":"gM C0bYi0ol70GNFm18dJxx4","nested":{},"type":"users"},"ts":1756115122.0587704}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-25T12:26:24.022059507Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756124784
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .3}} \
+      --header 'Content-Type: application/json' \
+      --header 'Host: localhost:8000' \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --header 'Accept: */*' \
+      --header 'Accept-Encoding: gzip, deflate' \
+      --header 'Connection: keep-alive' \
+      --data "{\"amplify\":5,\"blob_flags\":57,\"blob_numbers\":32,\"blob_text_size\":126,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"leaf\":true,\"note\":{{float .note59}}}],\"meta\":{\"b\":{{int .b}},\"d\":{{int .d3}},\"r\":{{int .b}}},\"refs\":[]},\"note\":\"{{string .note133}}\",\"rand\":{{float .rand19}},\"refs\":[]},\"ref_max_depth\":{{int .b}},\"ref_max_refs\":11}"

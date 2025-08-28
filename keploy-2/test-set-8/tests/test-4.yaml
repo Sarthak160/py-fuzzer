@@ -1,0 +1,53 @@
+version: api.keploy.io/v1beta1
+kind: Http
+name: test-4
+spec:
+    metadata: {}
+    req:
+        method: POST
+        proto_major: 1
+        proto_minor: 1
+        url: http://localhost:8000/create/{{string .entitytypesix6}}
+        header:
+            Accept: '*/*'
+            Accept-Encoding: gzip,deflate
+            Connection: keep-alive
+            Content-Length: "2015"
+            Content-Type: application/json
+            Host: localhost:8000
+            Keploy-Test-Id: test-5
+            Keploy-Test-Set-Id: test-set-7
+            User-Agent: python-httpx/0.27.0
+        body: '{"amplify":{{int .r}},"blob_flags":28,"blob_numbers":38,"blob_text_size":465,"compact":true,"payload":{"graph":{"children":[{"children":[{"leaf":true,"note":{{float .note17}}},{"children":[{"children":[{"leaf":true,"note":{{float .note9}}},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"leaf":true,"note":{{float .note}}}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]},{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]},{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d3}},"r":{{int .r}}},"refs":[]},{"children":[{"leaf":true,"note":{{float .note10}}},{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d3}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .r}},"r":{{int .r}}},"refs":[]},{"leaf":true,"note":{{float .note6}}},{"children":[{"children":[{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]},{"leaf":true,"note":{{float .note15}}},{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d3}},"r":{{int .r}}},"refs":[]},{"children":[{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]},{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]},{"children":[{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]},{"meta":{"b":{{int .r}},"d":{{int .d}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d1}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d3}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .r}},"r":{{int .r}}},"refs":[]}],"meta":{"b":{{int .r}},"d":{{int .d2}},"r":{{int .r}}},"refs":[]},"note":"{{string .note5}}","rand":{{float .rand3}},"refs":[]},"ref_max_depth":5,"ref_max_refs":11}'
+        timestamp: 2025-08-26T06:16:33.251992557Z
+    resp:
+        status_code: 200
+        header:
+            Content-Encoding: gzip
+            Content-Length: "555"
+            Content-Type: application/json
+            Date: Tue, 26 Aug 2025 06:16:32 GMT
+            Server: uvicorn
+            Vary: Accept-Encoding
+        body: '{"blobs":[{"flags":{"f0":false,"f1":false,"f2":true,"f3":true,"f4":false,"f5":false,"f6":false,"f7":false},"numbers":[945594,684502,782902,604344,244215,415931,508194,397703],"text":"NRfFgF1HD7bWELF74u20jk424sZv4p6z5 iq0B63x 79vNuelrik1683UeA I8SdfSuzJOzj9gI92J62WtTjc8B7SJfMaG ZrARSKgK1xx0CMWfBhbikZrqsH32Pzsmi"}],"entity_type":"reports","id":"report_ps_phn9ws7i8p8m","payload":{"graph":{"children":[{"children":[{"leaf":true,"note":{{float .note17}}},{"children":[{"children":[{"leaf":true,"note":{{float .note9}}},{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"leaf":true,"note":{{float .note}}}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]}],"meta":{"b":3,"d":2,"r":3},"refs":[]},{"children":[{"leaf":true,"note":{{float .note10}}},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]}],"meta":{"b":3,"d":2,"r":3},"refs":[]}],"meta":{"b":3,"d":3,"r":3},"refs":[]},{"leaf":true,"note":{{float .note6}}},{"children":[{"children":[{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"leaf":true,"note":{{float .note15}}},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]}],"meta":{"b":3,"d":2,"r":3},"refs":[]},{"children":[{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]},{"children":[{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]},{"meta":{"b":3,"d":0,"r":3},"refs":[]}],"meta":{"b":3,"d":1,"r":3},"refs":[]}],"meta":{"b":3,"d":2,"r":3},"refs":[]}],"meta":{"b":3,"d":3,"r":3},"refs":[]}],"meta":{"b":3,"d":4,"r":3},"refs":[]},"note":"{{string .note5}}","rand":{{float .rand3}},"refs":[]},"ts":1756187639.0698173}'
+        status_message: OK
+        proto_major: 0
+        proto_minor: 0
+        timestamp: 2025-08-26T06:16:35.279781588Z
+    objects: []
+    assertions:
+        noise:
+            header.Date: []
+    created: 1756188995
+curl: |-
+    curl --request POST \
+      --url http://localhost:8000/create/{{string .entitytypesix6}} \
+      --header 'Connection: keep-alive' \
+      --header 'Host: localhost:8000' \
+      --header 'Content-Type: application/json' \
+      --header 'Accept: */*' \
+      --header 'Keploy-Test-Set-Id: test-set-7' \
+      --header 'Keploy-Test-Id: test-5' \
+      --header 'Accept-Encoding: gzip,deflate' \
+      --header 'User-Agent: python-httpx/0.27.0' \
+      --data "{\"amplify\":{{int .r}},\"blob_flags\":28,\"blob_numbers\":38,\"blob_text_size\":465,\"compact\":true,\"payload\":{\"graph\":{\"children\":[{\"children\":[{\"leaf\":true,\"note\":{{float .note17}}},{\"children\":[{\"children\":[{\"leaf\":true,\"note\":{{float .note9}}},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"leaf\":true,\"note\":{{float .note}}}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]},{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]},{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d3}},\"r\":{{int .r}}},\"refs\":[]},{\"children\":[{\"leaf\":true,\"note\":{{float .note10}}},{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d3}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .r}},\"r\":{{int .r}}},\"refs\":[]},{\"leaf\":true,\"note\":{{float .note6}}},{\"children\":[{\"children\":[{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]},{\"leaf\":true,\"note\":{{float .note15}}},{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d3}},\"r\":{{int .r}}},\"refs\":[]},{\"children\":[{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]},{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]},{\"children\":[{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]},{\"meta\":{\"b\":{{int .r}},\"d\":{{int .d}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d1}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d3}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .r}},\"r\":{{int .r}}},\"refs\":[]}],\"meta\":{\"b\":{{int .r}},\"d\":{{int .d2}},\"r\":{{int .r}}},\"refs\":[]},\"note\":\"{{string .note5}}\",\"rand\":{{float .rand3}},\"refs\":[]},\"ref_max_depth\":5,\"ref_max_refs\":11}"
